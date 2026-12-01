@@ -104,8 +104,8 @@ branch is not checked. CI stays the gate on `main`.
 
 ## CI
 
-`.github/workflows/ci.yml` runs on every pull request to `main` and on
-every push to `main`, on `ubuntu-latest`. Each job is a check required on
+`.github/workflows/ci.yml` runs on every pull request to `develop` or `main` and on
+every push to either, on `ubuntu-latest`. Each job is a check required on
 `main`; the check's name is the job's name:
 
 | Job | Runs |
